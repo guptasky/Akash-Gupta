@@ -1,0 +1,117 @@
+deploy-task.zip
+
+ Hi Akash Gupta,
+
+ Thank you for your time so far. This email contains your practical assignment.
+
+⏱ Time limit: you must reply with your submission within 3 hours 30 minutes of the time this email was received. The work itself should take about 3 hours. The extra 30 minutes is for packaging and sending. Submissions received after the deadline will not be considered, so please plan your time. If something is unfinished, submit what you have and list what's missing in NOTES.md.
+
+Please be ready before you start the clock (setup time counts toward the 3h 30m)
+
+- A Linux machine or VM (Ubuntu or similar) with Docker and Docker Compose.
+
+- A Windows machine or VM with Docker (Docker Desktop or equivalent).
+
+- A second device on the same network for testing, or a way to test from outside the host.
+
+Scenario
+
+A client is moving a small web application (API, static front end, database) onto their own physical servers. Users reach it from the office LAN. The primary server runs Linux. A legacy server runs Windows, and the client wants the same stack there as a fallback. The attached starter project works on the developer's laptop but fails in real deployment.
+
+Attached: deploy-task.zip
+
+Part 1: Linux deployment (~50 min)
+
+1. Run the stack with Docker Compose and make it reachable at http://<server-ip>/ from another machine, not just localhost.
+
+2. Fix everything that prevents it working. Don't assume the starter project is correct.
+
+3. It must survive a reboot and recover if a container crashes.
+
+4. The app must see the real client IP, not the Docker gateway.
+
+5. The database must not be reachable from the LAN.
+
+Part 2: Windows deployment (~45 min)
+
+1. Get the same stack running and reachable from another device.
+
+2. Make it start after a reboot without anyone logging in. State your Docker setup (Docker Desktop, WSL2, Windows containers, or other) and why.
+
+3. List the differences from Linux that affected you, and why they exist.
+
+Part 3: HTTPS and security (~30 min)
+
+1. There is no public domain, only an internal IP or hostname. Set up HTTPS for the LAN, and explain your certificate approach and how clients would trust it.
+
+2. Add sensible hardening, and for each item say what threat it addresses.
+
+3. Explain what you deliberately left out, and why.
+
+Part 4: Operations (~35 min)
+
+1. Logging: logs must not fill the disk.
+
+2. Health: health checks so nginx doesn't route to a broken app.
+
+3. Deploy and rollback: a script or procedure to deploy a new version with minimal downtime and roll back in under 2 minutes.
+
+4. Backup: how is the database backed up, and how do you know a backup works?
+
+Part 5: Design write-up (~20 min)
+
+In NOTES.md, answer in 1–2 paragraphs each:
+
+- It's 3am and users report intermittent 502s. What do you check, in order?
+
+- The client wants a second app on the same server and ports. How?
+
+- Would you recommend Docker on Windows Server for production here? Argue for or against.
+
+- What is the biggest risk in this setup, and what would you change given one more week?
+
+What to submit (all in one reply to this email, before the deadline)
+
+- Your fixed project (zip, or a repo link that is not modified after the deadline).
+
+- NOTES.md with:
+
+  - Every problem you hit, with the exact error message or log line (copy and paste, don't paraphrase).
+
+  - Your diagnosis steps, commands used and fix for each.
+
+  - The Linux vs Windows differences.
+
+  - The Part 5 answers.
+
+- Evidence from a second device: a screenshot or curl -v output showing the app reachable, with the timestamp visible. Set CANDIDATE_ID=<your full name> in the compose file first, because the page displays it.
+
+- A recording or terminal log (max 5 min) of a reboot or crash and the app recovering.
+
+- Time spent on each part.
+
+Next step
+
+Shortlisted candidates will have a 30-minute live call. You'll walk through your solution and debug or change something live. You must be able to explain every line you submit.
+
+How we evaluate: diagnosis method, understanding of why, production thinking, and honesty about trade-offs and gaps. Documentation and AI tools are allowed, but you must be able to explain and modify everything yourself.
+
+Please confirm receipt of this email by replying "Received". Good luck.
+
+Best regards,
+
+Figment Global Solutions
+
+Sakshi Munot
+
+HR Associate
+
+☎ +91 9604663381
+
+TaxCPC, GSTCPC, NoticeCPC, 26ASCPC
+
+For any escalation, please reach out: hr@figmentglobal.com
+
+ 
+
+Disclaimer: This email and any attachments transmitted with it are confidential and intended solely for the use of the individual or entity to whom they are addressed. If you have received this email in error, please notify the sender immediately and delete this message and any attachments from your system. Any unauthorized review, use, disclosure, or distribution is prohibited. Please be aware that communication by email is not a secure method and any information transmitted could be intercepted, corrupted, or lost. The views and opinions expressed in this email are solely those of the author and do not necessarily represent those of the company. Our company accepts no liability for any damage caused by any virus transmitted by this email and we have taken due care for virus scanning.Thank you.
